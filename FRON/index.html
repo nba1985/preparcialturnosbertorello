@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Turnos - Peluquería</title>
+    <link rel="stylesheet" href="./estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>Sistema de Turnos - Peluquería</h1>
+    <p>Frontend conectado a API Node.js y SQL Server</p>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#registro">Registrar turno</a>
+    <a href="#listado">Listado de turnos</a>
+</nav>
+
+<main>
+    <section class="panel" id="registro">
+        <h2>Registrar Turno</h2>
+
+        <form id="formTurno">
+            <input type="text" id="cliente" placeholder="Nombre del cliente">
+
+            <select id="servicio">
+                <option value="">Seleccione servicio</option>
+                <option value="Corte de cabello">Corte de cabello</option>
+                <option value="Tintura">Tintura</option>
+                <option value="Peinado">Peinado</option>
+                <option value="Barba">Barba</option>
+                <option value="Lavado y secado">Lavado y secado</option>
+            </select>
+
+            <input type="date" id="fecha">
+
+            <input type="time" id="hora">
+
+            <select id="confirmado">
+                <option value="true">Confirmado</option>
+                <option value="false">No confirmado</option>
+            </select>
+
+            <button type="submit">Guardar Turno</button>
+        </form>
+
+        <p id="mensaje"></p>
+    </section>
+
+    <section class="panel" id="listado">
+        <h2>Listado de Turnos</h2>
+
+        <div class="acciones">
+            <button id="btnCargar">Recargar turnos</button>
+            <button id="btnTodos">Mostrar todos</button>
+            <button id="btnConfirmados">Mostrar confirmados</button>
+            <button id="btnNoConfirmados">Mostrar no confirmados</button>
+        </div>
+
+        <div id="listadoTurnos" class="galeria"></div>
+    </section>
+</main>
+
+<footer>
+    <p>Sistema de Turnos - Peluquería</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
